@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+title: "Formal Logic–Based High School Mathematics Education"
+message: "If you use this work, please cite it as below."
+type: other
+
+authors:
+  - family-names: "Do"
+    given-names: "Gang-su"
+    affiliation: "Shindo High School, Republic of Korea"
+
+keywords:
+  - High School Mathematics
+  - Propositional Logic
+  - Mathematical Proof
+  - Geometry Education
+  - Curriculum Reconstruction
+
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Do"
+      given-names: "Gang-su"
+    - family-names: "Ryu"
+      given-names: "Hyunki"
+    - family-names: "Kim"
+      given-names: "Kwangsu"
+  title: "Proof of Three Classical Spatial Geometry Problems Using Set Theory and Plane Geometry"
+  journal: "East Asian Mathematical Journal"
+  year: 2023
+  url: "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002993959"
